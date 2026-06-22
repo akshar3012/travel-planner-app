@@ -1,0 +1,146 @@
+.planner-page {
+  min-height: 100vh;
+  background: linear-gradient(to right, #f8fafc, #e0f2fe);
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.planner-container {
+  background: white;
+  width: 100%;
+  max-width: 700px;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.planner-container h1 {
+  font-size: 38px;
+  color: #0f172a;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.planner-container p {
+  text-align: center;
+  color: #475569;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.planner-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.form-group input {
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: #0ea5e9;
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.15);
+}
+
+.planner-btn {
+  background: #0f172a;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.planner-btn:hover {
+  background: #1e293b;
+}
+
+.saved-trip {
+  margin-top: 35px;
+  background: #f8fafc;
+  border: 1px solid #dbeafe;
+  padding: 25px;
+  border-radius: 14px;
+}
+
+.saved-trip h2 {
+  color: #0f172a;
+  margin-bottom: 16px;
+}
+
+.saved-trip p {
+  margin-bottom: 10px;
+  color: #334155;
+  font-size: 16px;
+  text-align: left;
+}
+
+.trip-item {
+  padding: 10px 0;
+}
+
+.trip-item hr {
+  margin-top: 12px;
+  border: none;
+  border-top: 1px solid #cbd5e1;
+}
+
+.delete-btn {
+  margin-top: 10px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+@media (max-width: 768px) {
+  .planner-container {
+    padding: 28px 20px;
+  }
+
+  .planner-container h1 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 576px) {
+  .planner-page {
+    padding: 40px 15px;
+  }
+
+  .planner-container p {
+    font-size: 15px;
+  }
+
+  .planner-btn {
+    width: 100%;
+  }
+}
